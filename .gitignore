@@ -1,0 +1,33 @@
+# Secrets — never commit
+firmware/include/secrets.h
+*.env
+
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# ROS 2 / colcon
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editors / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Large media and data (link them instead)
+*.mp4
+*.mov
+*.bag
+*.db3
