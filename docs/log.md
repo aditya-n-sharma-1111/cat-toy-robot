@@ -2,7 +2,7 @@
 
 Newest first. A few lines per session: what I tried, what happened, what's next.
 
-## 2026-04-12
+## 2026-12-04
 - Set up WSL, git, SSH and Github; first push.
 
 ## 2026-11-30
